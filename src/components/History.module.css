@@ -1,0 +1,59 @@
+.wrap { display: flex; flex-direction: column; gap: 1rem; }
+
+.summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.metric {
+  background: var(--gray-100);
+  border-radius: var(--radius-md);
+  padding: 12px 14px;
+}
+
+.metricLabel {
+  font-size: 11px;
+  color: var(--gray-400);
+  margin-bottom: 4px;
+}
+
+.metricValue {
+  font-size: 20px;
+  font-weight: 500;
+  color: var(--gray-800);
+}
+
+.dateGroup { display: flex; flex-direction: column; gap: 8px; }
+
+.dateLabel {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--gray-400);
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+}
+
+.empty {
+  text-align: center;
+  font-size: 13px;
+  color: var(--gray-400);
+  padding: 2rem 0;
+}
+
+.exportBtn {
+  align-self: center;
+  font-size: 13px;
+  padding: 9px 24px;
+  border-radius: var(--radius-md);
+  border: 0.5px solid var(--gray-200);
+  background: white;
+  color: var(--gray-600);
+  transition: background 0.15s;
+  margin-top: 0.5rem;
+}
+
+.exportBtn:hover {
+  background: var(--gray-100);
+  color: var(--gray-800);
+}
